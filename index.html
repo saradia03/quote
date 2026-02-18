@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quote Generator</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; }
+    h1 { font-size: 22px; }
+    button { padding: 12px 16px; cursor: pointer; border-radius: 10px; border: 1px solid #ddd; background: #fff; }
+    #box { margin-top: 18px; padding: 18px; border: 1px solid #ddd; border-radius: 12px; min-height: 70px; font-size: 18px; line-height: 1.4; }
+    .meta { margin-top: 10px; color: #666; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Gjenerues Citatësh</h1>
+  <button id="btn">Gjenero një citat</button>
+  <div id="box">Kliko butonin për të marrë një citat.</div>
+  <div class="meta">Random, falas, pa llogari.</div>
+
+  <script>
+    // Vendos citatet këtu (një për rresht)
+    const quotes = [
+      "Sot është një mundësi e re.",
+      "Vazhdo edhe kur është vështirë.",
+      "Hapat e vegjël krijojnë rezultate të mëdha."
+    ];
+
+    const box = document.getElementById("box");
+    document.getElementById("btn").addEventListener("click", () => {
+      const i = Math.floor(Math.random() * quotes.length);
+      box.textContent = quotes[i];
+    });
+  </script>
+</body>
+</html>
